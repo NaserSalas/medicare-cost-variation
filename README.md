@@ -2,7 +2,9 @@
 
 **A PySpark analysis of 9.8 million Medicare Part B claims records (CMS, 2024)**
 
-States that look expensive on Medicare's raw cost per service mostly aren't overpaying. They deliver a costlier mix of procedures. Separating **service mix** from **price**, and flagging **high-utilization outliers**, points cost review to very different places than a raw ranking would.
+[One-page policy brief (PDF)](docs/Medicare_Mix_vs_Price_Policy_Brief.pdf)
+
+States that look expensive on Medicare's raw cost per service...
 
 ![Mix vs price](fig1_mix_vs_price.png)
 
