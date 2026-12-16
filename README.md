@@ -10,7 +10,7 @@ States that look expensive on Medicare's raw cost per service...
 
 ## Key findings
 
-- **Mix, not price, drives state differences.** Across all 50 states and DC, service mix shifts cost per service by more than $2 in 34 states. Price does so in only 5, all of them *below* expectation. A state's gap from the national average correlates 0.98 with its mix effect and about 0 with its price effect.
+- **Mix, not price, drives state differences.** Across all 50 states and DC, using standardized payments (which remove Medicare's geographic pay adjustments), service mix shifts cost per service by more than $2 in 34 states. Price does so in only 5, all of them *below* expectation. A state's gap from the national average correlates 0.98 with its mix effect and about 0 with its price effect. On actual payments, price matters in 22 states, mostly because of those geographic adjustments.
 - **The "most expensive" states pay about the expected price.** Idaho, Wisconsin and DC top the raw ranking ($45 to $49 per service), but their service baskets cost 27% to 41% more than average while their prices are within 4% of expected.
 - **About $2.9B (3.0%) of the $97.2B paid is estimated excess from high-utilization outliers.** California holds $716M of it, 5.6% of its own payments versus 2.2% for the median state.
 - **Excess is concentrated.** Three office and hospital visit codes (99214, 99213, 99232) hold about a third of it.
