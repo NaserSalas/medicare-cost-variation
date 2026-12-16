@@ -4,7 +4,7 @@
 
 States that look expensive on Medicare's raw cost per service mostly aren't overpaying. They deliver a costlier mix of procedures. Separating **service mix** from **price**, and flagging **high-utilization outliers**, points cost review to very different places than a raw ranking would.
 
-![Mix vs price](figures/fig1_mix_vs_price.png)
+![Mix vs price](fig1_mix_vs_price.png)
 
 ## Key findings
 
@@ -13,7 +13,7 @@ States that look expensive on Medicare's raw cost per service mostly aren't over
 - **About $2.9B (3.0%) of the $97.2B paid is estimated excess from high-utilization outliers.** California holds $716M of it, 5.6% of its own payments versus 2.2% for the median state.
 - **Excess is concentrated.** Three office and hospital visit codes (99214, 99213, 99232) hold about a third of it.
 
-![Excess concentration](figures/fig2_excess_concentration.png)
+![Excess concentration](fig2_excess_concentration.png)
 
 ## Why it matters
 
@@ -43,7 +43,7 @@ Bash/gawk (cleaning) · HDFS · MapReduce · Hive · Impala · **PySpark** · Ta
 
 ```
 src/        PySpark notebook/script: decomposition + outlier analysis
-figures/    charts used above
+(root)    charts used above
 docs/       one-page policy brief
 ```
 
